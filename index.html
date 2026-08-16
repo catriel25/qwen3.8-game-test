@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA STRIKE — Sector Defense Protocol</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%;
+    background: #01020a; overflow: hidden;
+  }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(ellipse at center, #050818 0%, #01020a 70%);
+  }
+  #game {
+    display: block;
+    cursor: crosshair;
+    box-shadow: 0 0 80px rgba(40, 120, 200, 0.12), 0 0 10px rgba(0,0,0,0.8);
+    border-radius: 4px;
+  }
+  #boot {
+    position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+    color: #4fd8ff; font-family: "Rajdhani", "Segoe UI", sans-serif; font-size: 15px;
+    letter-spacing: 0.35em; opacity: 0.7; pointer-events: none;
+    transition: opacity 0.6s; z-index: 10;
+  }
+  #boot.hidden { opacity: 0; }
+</style>
+</head>
+<body>
+<div id="boot">INITIALIZING SECTOR DEFENSE…</div>
+<canvas id="game"></canvas>
+<script src="js/utils.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/background.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/entities.js"></script>
+<script src="js/waves.js"></script>
+<script src="js/game.js"></script>
+<script>
+  document.getElementById('boot').classList.add('hidden');
+</script>
+</body>
+</html>
